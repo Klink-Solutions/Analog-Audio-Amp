@@ -1,0 +1,41 @@
+Designator,Qty,Value,Description,Footprint,Functional_Stage
+"R1, R2",2,10k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Virtual Ground (VM) 50% Divider
+R3,1,10R,1/4W 1% Metal Film Resistor,Axial 7.62mm,Virtual Ground (U6A) Isolation
+R4,1,2.2k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Power LED (D2) Current Limit (~4.4 mA)
+"R5, R6",2,100k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Input Stage DC Bias to VM (L/R)
+"R7, R8",2,680R,1/4W 1% Metal Film Resistor,Axial 7.62mm,High-Pass Filter Stop (f_max = 498 Hz)
+"R9, R10",2,470R,1/4W 1% Metal Film Resistor,Axial 7.62mm,Low-Pass Filter Stop (f_max = 22.6 kHz)
+"R11, R12",2,10k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Gain Stage (U3) AC Ground Leg (L/R)
+"R13, R14",2,10k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Gain Stage (U3) Feedback (Av = 2.0 / +6 dB)
+"R15, R16",2,10k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Active Mono Summing Network (U6B)
+"R17, R18, R19, R20",4,1.2k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Class AB Bias Diode-String Pull Resistors
+"R21, R22, R23, R24",4,4.7R,1/2W 1% Metal Film Resistor,Axial 10.16mm,Class AB Output Emitter Degeneration
+"R25, R26",2,100k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Output Coupling Anti-Pop Bleed to GND
+"R27, R28",2,470k,1/4W 1% Metal Film Resistor,Axial 7.62mm,Peak Detector Decay (tau = 470 ms)
+"R29, R30",2,2.4k,1/4W 1% Metal Film Resistor,Axial 7.62mm,LM3915 Reference Upper Divider
+"R31, R32",2,3.0k,1/4W 1% Metal Film Resistor,Axial 7.62mm,LM3915 Reference Lower Divider (2.81 V span)
+"R33, R34",2,82R,1W 5% Metal Oxide Resistor,Axial 12.70mm,LM3915 Shared LED Anode Rail Dropper
+"R35, R36",2,100R,1/4W 1% Metal Film Resistor,Axial 7.62mm,Peak Detector (U5) Output Current Limiter
+"C1, C13, C14",3,470uF 25V,Radial Electrolytic Capacitor,D10xP5.0mm,Main Bulk Cap (C1) & Output AC Coupling (C13/C14)
+"C3, C4",2,100uF 25V,Radial Electrolytic Capacitor,D6.3xP2.5mm,Virtual Ground Divider & Output Reservoir
+"C5, C6, C11, C12, C17, C18",6,10uF 25V,Radial Electrolytic Capacitor,D5.0xP2.0mm,Input AC Coupling & Gain AC Ground & LED Bypass
+"C15, C16",2,1uF 50V,Polyester / Mylar Film Capacitor,P5.0mm,Low-Leakage Peak Detector Hold Caps (L/R)
+"C7, C8",2,470nF 50V,Polyester / Mylar Film Capacitor,P5.0mm,Variable High-Pass Filter Caps (L/R)
+"C2, C19, C20, C21, C22, C23, C24, C25, C26",9,100nF 50V,MLCC Ceramic X7R Capacitor,P5.08mm,Supply HF Bypass (C2) & 8 IC Local Bypass Caps
+"C9, C10",2,15nF 50V,Polyester / Mylar Film Capacitor,P5.0mm,Variable Low-Pass Filter Caps (L/R)
+RV1,1,10k_LIN,Dual-Gang Linear Potentiometer,16mm PCB Pot,High-Pass Filter Sweep (32 Hz - 498 Hz)
+RV2,1,10k_LIN,Dual-Gang Linear Potentiometer,16mm PCB Pot,Low-Pass Filter Sweep (1.01 kHz - 22.6 kHz)
+RV3,1,50k_LOG,Dual-Gang Logarithmic Potentiometer,16mm PCB Pot,Stereo Master Volume Control
+SW1,1,SW_DPDT,DPDT Toggle Switch (On-On),Panel / PCB,Stereo / Mono-Sum Mode Selector
+SW2,1,SW_SPST,SPST Toggle Switch (On-Off),Panel / PCB,Main DC Power Switch
+"U1, U2, U3, U4, U6",5,NE5532P,Dual Low-Noise Audio Op-Amp,DIP-8,Input Buffer & HPF & 2x Gain & Class AB & VM/Mono
+U5,1,LM358P,Dual Single-Supply Op-Amp,DIP-8,L/R Precision Peak Detectors
+"U7, U8",2,LM3915N,Logarithmic 10-LED Display Driver,DIP-18,L/R 3 dB/step Bar-Graph VU Meter Drivers
+"Q1, Q2",2,BC337,NPN Epitaxial Silicon Transistor,TO-92,Class AB Positive Output Emitter-Followers (L/R)
+"Q3, Q4",2,BC327,PNP Epitaxial Silicon Transistor,TO-92,Class AB Negative Output Emitter-Followers (L/R)
+D1,1,1N5819,40V 1A Schottky Barrier Diode,DO-41,Series Reverse-Polarity Input Protection
+"D3, D4, D5, D6, D7, D8",6,1N4148,Fast Switching Signal Diode,DO-35,Class AB Thermal Bias (D3-D6) & Peak Rectifiers (D7/D8)
+D2,1,LED_3MM_GREEN,3mm Round Diffused Green LED,T-1 (3mm),Power-On Indicator
+"D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28",20,LED_RECT_2x5,2x5x7mm Rectangular Diffused LED,2x5mm THT,Dual 10-Segment Bar-Graph Arrays (14G / 4Y / 2R)
+J1,1,HC-DC-005-1.6-03A,5.5x2.1mm Switched DC Barrel Jack,PCB THT,12V DC Power Input
+"J2, J3",2,PJ-313_TRS,3.5mm Stereo TRS Phone Jack,PCB THT,Stereo Line Input (J2) & Headphone Output (J3)
