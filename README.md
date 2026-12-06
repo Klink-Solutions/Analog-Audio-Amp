@@ -30,7 +30,7 @@ A through-hole analog headphone amplifier with  adjustable high-pass and low-pas
 |[README.md](README.md)| You are here|
 
 
-## Bill of materials
+## Bill of materials for purchace
 | Item | Qty | Supplier | Cost/item | Total Cost | link |
 | --- | --- | --- | --- | --- | --- |
 | LM3915N(XBLW) | 2 | LCSC | $0.52 | $1.04 | https://www.lcsc.com/product-detail/C55109574.html |
@@ -43,7 +43,49 @@ A through-hole analog headphone amplifier with  adjustable high-pass and low-pas
 | Capacitors|  | LCSC | | $2.5 | |
 | Estimated total shipping | 1 |  | $ 11.87 |
 
-The project uses a few additional parts that I had a lying around at home and are so not includes in this BOM
+## Full BOM 
+| Reference Designator | Quantity | Value | Description |
+| :--- | :---: | :--- | :--- |
+| R1, R2 | 2 | 10k | 1/4W 1% Metal Film Resistor |
+| R3 | 1 | 10R | 1/4W 1% Metal Film Resistor |
+| R4 | 1 | 2.2k | 1/4W 1% Metal Film Resistor |
+| R5, R6 | 2 | 100k | 1/4W 1% Metal Film Resistor |
+| R7, R8 | 2 | 680R | 1/4W 1% Metal Film Resistor |
+| R9, R10 | 2 | 470R | 1/4W 1% Metal Film Resistor |
+| R11, R12 | 2 | 10k | 1/4W 1% Metal Film Resistor |
+| R13, R14 | 2 | 10k | 1/4W 1% Metal Film Resistor |
+| R15, R16 | 2 | 10k | 1/4W 1% Metal Film Resistor |
+| R17, R18, R19, R20 | 4 | 1.2k | 1/4W 1% Metal Film Resistor |
+| R21, R22, R23, R24 | 4 | 4.7R | 1/2W 1% Metal Film Resistor |
+| R25, R26 | 2 | 100k | 1/4W 1% Metal Film Resistor |
+| R27, R28 | 2 | 470k | 1/4W 1% Metal Film Resistor |
+| R29, R30 | 2 | 2.4k | 1/4W 1% Metal Film Resistor |
+| R31, R32 | 2 | 3.0k | 1/4W 1% Metal Film Resistor |
+| R33, R34 | 2 | 82R | 1W 5% Metal Oxide Resistor |
+| R35, R36 | 2 | 100R | 1/4W 1% Metal Film Resistor |
+| C1, C13, C14 | 3 | 470uF 25V | Radial Electrolytic Capacitor |
+| C3, C4 | 2 | 100uF 25V | Radial Electrolytic Capacitor |
+| C5, C6, C11, C12, C17, C18 | 6 | 10uF 25V | Radial Electrolytic Capacitor |
+| C15, C16 | 2 | 1uF 50V | Polyester / Mylar Film Capacitor |
+| C7, C8 | 2 | 470nF 50V | Polyester / Mylar Film Capacitor |
+| C2, C19, C20, C21, C22, C23, C24, C25, C26 | 9 | 100nF 50V | MLCC Ceramic X7R Capacitor |
+| C9, C10 | 2 | 15nF 50V | Polyester / Mylar Film Capacitor |
+| RV1 | 1 | 10k_LIN | Dual-Gang Linear Potentiometer |
+| RV2 | 1 | 10k_LIN | Dual-Gang Linear Potentiometer |
+| RV3 | 1 | 50k_LOG | Dual-Gang Logarithmic Potentiometer |
+| SW1 | 1 | SW_DPDT | DPDT Toggle Switch (On-On) |
+| SW2 | 1 | SW_SPST | SPST Toggle Switch (On-Off) |
+| U1, U2, U3, U4, U6 | 5 | NE5532P | Dual Low-Noise Audio Op-Amp |
+| U5 | 1 | LM358P | Dual Single-Supply Op-Amp |
+| U7, U8 | 2 | LM3915N | Logarithmic 10-LED Display Driver |
+| Q1, Q2 | 2 | BC337 | NPN Epitaxial Silicon Transistor |
+| Q3, Q4 | 2 | BC327 | PNP Epitaxial Silicon Transistor |
+| D1 | 1 | 1N5819 | 40V 1A Schottky Barrier Diode |
+| D3, D4, D5, D6, D7, D8 | 6 | 1N4148 | Fast Switching Signal Diode |
+| D2 | 1 | LED_3MM_GREEN | 3mm Round Diffused Green LED |
+| D9–D28 | 20 | LED_RECT_2x5 | 2x5x7mm Rectangular Diffused LED |
+| J1 | 1 | HC-DC-005-1.6-03A | 5.5x2.1mm Switched DC Barrel Jack |
+| J2, J3 | 2 | PJ-313_TRS | 3.5mm Stereo TRS Phone Jack |
 
 ## Help
 
